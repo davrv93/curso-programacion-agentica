@@ -4,13 +4,13 @@ Material abierto del curso de [JMD Learning](https://jmd-learn.online): cada ses
 
 > Programar con agentes de IA (empezando por OpenCode): instalar las herramientas, entender qué hay detrás (proveedores, modelos, parámetros, MCP, skills) y construir proyectos reales con un agente al lado.
 
-**3 sesiones** · 2 dictadas · 2 con grabación · 1 con video resumen
+**3 sesiones** · 2 dictadas · 2 con grabación · 2 con video resumen
 
 ## Sesiones
 
 | # | Grupo | Fecha (hora de Lima) | Sesión | Grabación | Videos |
 |---|---|---|---|---|---|
-| 1 | Grupo 2 | lun 12 oct 2026, 9:40 p. m. | [Grupo 2 · Clase 1 · Instalar las herramientas y entender qué hay detrás](#g2-01) | [▶ ver](https://us06web.zoom.us/rec/share/7YkodKS8oXOTfiBcqVuUPQ3pJR-UwSbqF0rby7tXHvoht9GOsVrKzK8_shKc4IBK.61Kr0dGu-L48pKYS?pwd=DEoxflsJrDyI2eqOLgAAIAAAAFEhjlCI2zZSjKKDYJ4zLoVaElYd92kD1aRSOq7FS5YoZuFA-j-y_dYc_wDPbCD7BjAwMDAwNA) | — |
+| 1 | Grupo 2 | lun 12 oct 2026, 9:40 p. m. | [Grupo 2 · Clase 1 · Instalar las herramientas y entender qué hay detrás](#g2-01) | [▶ ver](https://us06web.zoom.us/rec/share/7YkodKS8oXOTfiBcqVuUPQ3pJR-UwSbqF0rby7tXHvoht9GOsVrKzK8_shKc4IBK.61Kr0dGu-L48pKYS?pwd=DEoxflsJrDyI2eqOLgAAIAAAAFEhjlCI2zZSjKKDYJ4zLoVaElYd92kD1aRSOq7FS5YoZuFA-j-y_dYc_wDPbCD7BjAwMDAwNA) | 1 |
 | 2 | Grupo 2 | fecha por confirmar | [Grupo 2 · Clase 2 · Construir un asistente con skills, plan de trabajo y Edge AI](#g2-02) | próxima | — |
 | 3 | Grupo 2 | sáb 17 oct 2026, 9:45 p. m. | [Grupo 2 · Clase 3 · Tu chatbot de WhatsApp: wireframe, prototipo, Lit, Bun + Elysia, PostgreSQL y pruebas](#g2-03) | [▶ ver](https://us06web.zoom.us/rec/share/Yp2aUlzb0q7F2jgJ-yoj0VxTj7TDmBFcPsdMXIahNepBMS843oWQ1GFynmF_WCEu.HASCL6MRvcAuCKFk?pwd=DO-btE3qr3m8XY6V2wAAIAAAAKFqiQVSSYI1jGwdPAKITmwu0neplikocBeSnMmSHje3TTCOOLAriaHUJ8smEvC9TjAwMDAwNA) | 1 |
 
@@ -25,6 +25,9 @@ Lo que aprendes:
 - Conocer reglas, ahorro de contexto, MCP y las skills, y escribir tu primera skill
 
 ▶ **Grabación:** [ver en Zoom](https://us06web.zoom.us/rec/share/7YkodKS8oXOTfiBcqVuUPQ3pJR-UwSbqF0rby7tXHvoht9GOsVrKzK8_shKc4IBK.61Kr0dGu-L48pKYS?pwd=DEoxflsJrDyI2eqOLgAAIAAAAFEhjlCI2zZSjKKDYJ4zLoVaElYd92kD1aRSOq7FS5YoZuFA-j-y_dYc_wDPbCD7BjAwMDAwNA) · código `%+90=SSB`
+
+🎬 **Videos:**
+- [Resumen en 1 minuto](https://github.com/davrv93/curso-programacion-agentica/releases/download/videos/g2-01-resumen-1min.mp4)
 
 📂 **Material:**
 - [Instalador de todo el curso (Windows, macOS, Linux)](https://github.com/davrv93/jmd/tree/main/instalador)
